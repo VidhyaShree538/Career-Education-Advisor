@@ -1,0 +1,6 @@
+user_id,name,email,user_type,age,stream,education_level,current_role,skills,interests,budget,location,timeline,work_mode,riasec_scores,updated_at
+7,muthu1973,muthu1973@gmail.com,school_student,18,Science (PCB),High School (11th/12th),,Biology; Python,Biotechnology; Data Science; Genetics,Medium,Remote / Hybrid,1 year,Hybrid,{},2026-10-17 05:06:35
+8,Vidhyashree V,vidhyashreev538@gmail.com,school_student,17,Science (PCM),High School (11th/12th),,,Artificial Intelligence; Robotics & Automation,Medium,Remote / Hybrid,1 year,Hybrid,{},2026-10-14 17:00:15
+9,Kavya Sharma,kavya.sharma@example-student.in,school_student,17,Science (PCM),High School (11th/12th),,Mathematics; Physics,Aerospace Engineering; Robotics & Automation,High,On-Campus,4 years,On-site,"{""R"":5,""I"":6,""A"":5,""S"":5,""E"":5,""C"":5}",2026-10-17 05:06:54
+10,Devansh Verma,devansh.verma@example.edu,school_student,17,Science (PCM),High School (11th/12th),,Python; Machine Learning; Linear Algebra,Artificial Intelligence; Autonomous Systems,Medium,Remote / Hybrid,2 years,Remote,"{""R"":5,""I"":6,""A"":5,""S"":5,""E"":5,""C"":5}",2026-10-17 06:37:18
+11,Geetha rani,geetharani31@gmail.com,college_student,21,Science (PCM),Bachelor's Degree,,Java; Spring Boot; SQL,Software Development,Low,Remote,6 months,Remote,"{""R"":5,""I"":6,""A"":4,""S"":5,""E"":5,""C"":6}",2026-10-17T06:49:04.051Z

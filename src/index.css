@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  
+  .glass-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  }
+
+  .glass-card-hover {
+    transition: all 0.2s ease-in-out;
+  }
+  .glass-card-hover:hover {
+    background: #ffffff;
+    border-color: var(--accent-border, #93c5fd);
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.08);
+  }
+
+  .match-glow {
+    box-shadow: 0 4px 20px -2px var(--glow-color, rgba(99, 102, 241, 0.15));
+  }
+
+  .accent-left-border {
+    border-left: 4px solid var(--accent-color, #4f46e5);
+  }
+}
+
+/* Light Theme Color Definitions - Strictly No Green */
+.theme-indigo {
+  --bg-primary: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --accent-color: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-light: #6366f1;
+  --accent-border: rgba(99, 102, 241, 0.35);
+  --glow-color: rgba(99, 102, 241, 0.15);
+}
+
+.theme-sapphire {
+  --bg-primary: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --accent-color: #0284c7;
+  --accent-hover: #0369a1;
+  --accent-light: #38bdf8;
+  --accent-border: rgba(2, 132, 199, 0.35);
+  --glow-color: rgba(2, 132, 199, 0.15);
+}
+
+.theme-amber {
+  --bg-primary: #fffbf5;
+  --bg-card: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --accent-color: #d97706;
+  --accent-hover: #b45309;
+  --accent-light: #f59e0b;
+  --accent-border: rgba(217, 119, 6, 0.35);
+  --glow-color: rgba(217, 119, 6, 0.15);
+}
+
+.theme-violet {
+  --bg-primary: #faf5ff;
+  --bg-card: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --accent-color: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-light: #8b5cf6;
+  --accent-border: rgba(124, 58, 237, 0.35);
+  --glow-color: rgba(124, 58, 237, 0.15);
+}
+
+.theme-midnight {
+  --bg-primary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --accent-color: #0f172a;
+  --accent-hover: #1e293b;
+  --accent-light: #334155;
+  --accent-border: rgba(15, 23, 42, 0.35);
+  --glow-color: rgba(15, 23, 42, 0.12);
+}

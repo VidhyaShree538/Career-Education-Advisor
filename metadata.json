@@ -1,0 +1,6 @@
+{
+  "name": "One Stop - Career & Education Advisor",
+  "description": "Personalized career recommendations and matching education paths with an AI Advisor layer for students and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
